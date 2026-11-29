@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Yashwant Singh 👋
 
-<!--
-**yashwantsingh4115/yashwantsingh4115** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cloud & DevOps Enthusiast
 
-Here are some ideas to get you started:
+Building scalable infrastructure, automation
+and cloud-native applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Exploring
+- Cloud Computing
+- Docker & Kubernetes
+- CI/CD Pipelines
+- Linux & Networking
+- Infrastructure as Code
+
+## 🛠️ Tech Stack
+Python | Linux | Docker | Git | GitHub Actions
+AWS | Kubernetes | Terraform
+
+## 📌 Featured Projects
+- CloudPulse — Infrastructure Monitoring
+- Yaan Drishya — Transport Management
+- Stranger-2-Stranger — Web Application
+
+## 🎯 2026 Goals
+- Build production-ready cloud projects
+- Contribute to open source
+- Learn infrastructure automation
+
+## 📫 Connect With Me
+[LinkedIn](https://www.linkedin.com/in/yashwantsingh4115/)
